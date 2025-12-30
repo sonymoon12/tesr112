@@ -1,0 +1,113 @@
+/* page 11*/
+footer p {
+    font-size: 12px;
+    color: #689cd2;
+    margin-top: 20px;
+}
+
+.small-icon {
+    width: 20px;
+    height: auto;
+    margin-right: 2px;
+    vertical-align: middle;
+}
+
+/* page 12 */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Spoqa Han Sans Neo', sans-serif;
+    background: url("background.png") no-repeat center center fixed;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* page 13 */
+.container {
+    text-align: center;
+    width: 300px;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* /*page 14  */
+.logo {
+    opacity: 0; /* 처음엔 안 보이게 */
+    transition: opacity 5s ease; /* 10초 동안 부드럽게 */
+}
+.logo.show {
+  opacity: 1;
+}
+/* page 14 */
+.profile a {
+    text-decoration: none;
+    font-size: 10px;
+    color: #555;
+}
+.profile h1 {
+    text-decoration: none;
+    margin-bottom: 30px;
+}
+
+/* page 15 */
+
+.links a {
+    display: block;
+    font-family: 'Spoqa Han Sans Neo', sans-serif;
+    font-size: 16px;
+    font-weight: 500;   
+    letter-spacing: -0.3px;
+    text-decoration: none;
+    background-color: #1E90FF;
+    color: #e0e0e0;
+    padding: 15px 0;
+    margin: 10px 0;
+    border-radius: 10px;
+    opacity: 0; /* 처음엔 안 보이게 */
+    transform: translateY(8px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.links a.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* page 16 */
+.link:hover {
+    background-color: #eaaa3c;
+    box-shadow: 0 6px 8px rgba(138, 9, 246, 0.15);
+}
+
+.link:active   {
+    background-color: #ffffff;
+    transform: scale(0.95);
+}
+
+/* page 17 */
+.call-button {
+    display: block;
+    text-decoration: none;
+    background-color: #1E90FF;
+    color: #ffffff;
+    padding: 15px 0;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: all 1.2s ease;
+}
+
+/* page 17 */
+.call-button:hover {
+    background-color: #eaaa3c;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.call-button:active   {
+    background-color: #1E90FF;
+    transform: scale(0.95);
+}
